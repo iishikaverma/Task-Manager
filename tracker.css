@@ -1,0 +1,105 @@
+body {
+  font-family: "Alan Sans", sans-serif;
+  font-style:normal;
+  font-size: xx-large;
+  background-image: url('background1.jpg'); 
+  background-size:cover;              
+  background-repeat: no-repeat;       
+  background-position: center top;
+  background-attachment:scroll;
+}
+h1{
+  color: rgb(255, 255, 255);
+  text-shadow: 1px 1px 2px pink;
+}
+#main-input{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#task-form{
+  background-color: white;
+  padding: 16px 27px 20px 27px;
+  border-radius: 5px;
+  gap:8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+input[type="text"]{
+  border: 1px solid rgb(136, 17, 136);
+  border-radius: 5px;
+  height: 30px;
+  width: 260px;
+  font-size: 1rem;
+  font-family: 'Roboto Slab', serif;
+  transition: background-color 0.2s;
+}
+input[type="text"]:focus{
+  background-color: rgb(243, 226, 242);
+}
+button[type="submit"] {
+  font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  color: white;
+  text-shadow: 1px 1px 2px rgb(0, 0, 0);
+  height: 32px;
+  width:80px;
+  font-size: 1rem;
+  border-radius: 5px;
+  background-color: rgb(136, 17, 136);
+  border: 1.8px solid rgb(136, 17, 136);
+  box-shadow:0 5px 20px rgba(0, 0, 0, 0.199);
+}
+button[type="submit"]:hover {
+  background-color: #ddc3dd;
+  color: black;
+  text-shadow: none;
+}
+li{
+  background-color:rgb(236, 215, 238);
+  list-style-type: none;
+  width:fit-content;
+  min-width: 400px;
+  margin: 3px auto;
+  border: 1px solid rgb(184, 74, 174);
+  padding: 8px;
+  border-radius: 10px;
+}
+
+#listOfTasks {
+  margin-top: 20px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+li.completed{
+  color: #725872;
+  text-decoration: line-through;
+}
+
+@media(max-width: 2369px){
+  body{
+    background-attachment: fixed;
+  }
+}
+@media(max-width: 430px){
+  body{
+    font-size: 1.4rem;
+  }
+  #task-form{
+    margin: 2%;
+    padding: 4%;
+  }
+  li{
+    margin: 5%;
+  }
+  input[type="text"]{
+    width:98%;
+  }
+  button[type="submit"]{
+    margin-top: 5px;
+    width:100%;
+  }
+}
